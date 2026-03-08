@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layanan CS Jembranakab</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Top Site Header -->
+  <div class="site-header">
+    <div class="site-header-inner">
+      <div class="site-logo">
+        <i class="fa-solid fa-building-columns"></i>
+      </div>
+      <div class="site-header-text">
+        <span class="site-title">Layanan CS Jembranakab</span>
+        <span class="site-subtitle">Dinas Komunikasi dan Informatika &mdash; Pemerintah Kabupaten Jembrana</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main App Area -->
+  <div class="app-container">
+    <div class="chat-wrapper">
+
+      <!-- Chat Header -->
+      <header class="chat-header">
+        <div class="header-info">
+          <div class="avatar">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <div class="title-details">
+            <h2>Jembrana Net-Assist</h2>
+            <span class="status"><span class="dot"></span> Online</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Chat Body -->
+      <div id="chat-box" class="chat-body">
+        <!-- Welcome Message -->
+        <div class="message bot">
+          <div class="msg-content">
+            Om Swastyastu! Saya Jembrana Net-Assist, Asisten Virtual IT Support Diskominfo. Ada yang bisa saya bantu
+            terkait koneksi internet atau jaringan hari ini?
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat Input Area -->
+      <div class="chat-footer">
+        <form id="chat-form">
+          <input type="text" id="user-input" placeholder="Ketik pesan Anda di sini..." autocomplete="off" required />
+          <button type="submit" id="send-btn">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
